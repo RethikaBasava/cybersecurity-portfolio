@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-**Project Name:** OWASP Juice Shop – Web Application Security Assessment  
+**Project Name:** OWASP Juice Shop – Web Application Security Assessment
 **Category:** Web Application Security Testing  
 **Testing Application:** OWASP Juice Shop  
 **Environment:** Kali Linux  
