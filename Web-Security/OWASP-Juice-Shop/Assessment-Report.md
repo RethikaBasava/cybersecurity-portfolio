@@ -48,6 +48,8 @@ To inspect HTTP response headers and identify the presence or absence of importa
 - Content-Security-Policy was not observed in the inspected response.
 - Strict-Transport-Security was not observed in the inspected response.
 
+**Evidence: network-header.png**
+
 **Potential Security Impact:**
 
 Missing or unsuitable security headers may reduce browser-side protection against certain web attacks. HSTS should be evaluated in an HTTPS deployment.
@@ -80,6 +82,8 @@ To inspect cookie security attributes and understand how cookies are protected.
 - Secure: False
 - HttpOnly: False
 - SameSite: No explicit value observed.
+
+**Evidence:cookie-security.png**
 
 **Potential Security Impact:**
 
@@ -114,6 +118,8 @@ To understand authentication session creation and logout behavior.
 - Before login: Authentication token cookie was not present.
 - After successful login: A cookie named token appeared.
 - After logout: The token cookie disappeared from browser storage.
+
+**Evidence: session-management.png**
 
 **Potential Security Impact:**
 
